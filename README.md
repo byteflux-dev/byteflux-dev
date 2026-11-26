@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="Animated Batman Emerging From Light" width="100%" />
+  <img src="assets/banner.gif" alt="Animated Over-Caffeinated AI & Data Engineer Cartoon Banner" width="100%" />
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Shaheer+Arshad+%F0%9F%A6%87;Senior+Data+Engineer;AI%2FML+%26+GenAI+Architect;Building+Production-Grade+Platforms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Shaheer+Arshad+%E2%98%95;Senior+Data+Engineer;AI%2FML+%26+GenAI+Architect;Building+Production-Grade+Platforms" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <i>"It's not who I am underneath, but what I do that defines me."</i> — <b>Engineering scalable data platforms and GenAI systems in the shadows of production complexity.</b>
+  <i>"Turning late-night caffeine into production-grade data pipelines."</i> — <b>Engineering scalable data platforms, GenAI systems, and self-healing MLOps architectures.</b>
 </p>
 
 ---
